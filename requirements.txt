@@ -1,0 +1,7 @@
+numpy
+matplotlib
+librosa
+scipy
+soundfile
+IPython
+jupyter
